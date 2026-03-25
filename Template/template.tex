@@ -7,7 +7,8 @@
 \usepackage{microtype}
 % \usepackage{vietnam}
 \usepackage{mathptmx}
-\usepackage{helvet}
+% \usepackage{helvet}
+\usepackage[semibold]{sourcesanspro}
 
 % --- 2. CĂN LỀ TRANG ---
 \usepackage[margin=2.5cm, top=3cm, headsep=1cm]{geometry}
@@ -24,7 +25,8 @@
 % --- 4. ĐỊNH DẠNG TIÊU ĐỀ (Căn trái, font không chân) ---
 \usepackage{parskip}
 \usepackage{titling}
-\pretitle{\begin{flushleft}\LARGE\sffamily\bfseries}
+\setlength{\droptitle}{-1.5cm}
+\pretitle{\begin{flushleft}\huge\sffamily\bfseries}
 \posttitle{\par\end{flushleft}\vskip 0.5em}
 \preauthor{\begin{flushleft}\normalsize\sffamily}
 \postauthor{\end{flushleft}}
@@ -42,7 +44,7 @@
 
 \renewenvironment{abstract}{%
     \begin{mdframed}[backgroundcolor=absgray, hidealllines=true, innertopmargin=1em, innerbottommargin=1em, innerleftmargin=1em, innerrightmargin=1em]
-    \noindent{\sffamily\bfseries Abstract}\par\vspace{0.5em}
+    \noindent{\sffamily\bfseries Abstract}\par\vspace{-0.5em}
     \small
 }{%
     \end{mdframed}
@@ -58,14 +60,13 @@
 
 \title{Title of the article}
 
-\author{Quang Chinh Pham \\[0.5em] % Dấu \\ để xuống dòng, [0.5em] để tạo chút khoảng cách
+\author{Quang Chinh Pham \\ % Dấu \\ để xuống dòng, [0.5em] để tạo chút khoảng cách
 \small\textit{Email: chinh.pq2514007@sis.hust.edu.vn}}
 
 \maketitle
 \thispagestyle{fancy} % Bắt buộc để trang đầu tiên hiện Header
 
 \begin{abstract}
-\noindent
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ante in nibh mauris cursus mattis molestie a iaculis at. Varius vel pharetra vel turpis nunc eget lorem.
 \end{abstract}
 

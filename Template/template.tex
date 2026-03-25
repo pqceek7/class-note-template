@@ -1,0 +1,82 @@
+\documentclass[11pt, a4paper]{article}
+
+% --- 1. CÀI ĐẶT FONT CHỮ ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+% \usepackage[T5]{fontenc}
+\usepackage{microtype}
+% \usepackage{vietnam}
+\usepackage{mathptmx}
+\usepackage{helvet}
+
+% --- 2. CĂN LỀ TRANG ---
+\usepackage[margin=2.5cm, top=3cm, headsep=1cm]{geometry}
+
+% --- 3. HEADER & FOOTER ---
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{} 
+\renewcommand{\headrulewidth}{0pt} % Bỏ đường kẻ ngang ở header cho giống bản gốc
+\fancyhead[L]{\small\itshape Fundamentals of Electric Circuits}
+\fancyhead[R]{\small \today}
+\fancyfoot[C]{\thepage}
+
+% --- 4. ĐỊNH DẠNG TIÊU ĐỀ (Căn trái, font không chân) ---
+\usepackage{parskip}
+\usepackage{titling}
+\pretitle{\begin{flushleft}\LARGE\sffamily\bfseries}
+\posttitle{\par\end{flushleft}\vskip 0.5em}
+\preauthor{\begin{flushleft}\normalsize\sffamily}
+\postauthor{\end{flushleft}}
+\date{} % Ẩn ngày tháng
+
+% --- 5. ĐỊNH DẠNG SECTION (Font không chân giống file .cls gốc) ---
+\usepackage{titlesec}
+\titleformat{\section}{\large\sffamily\bfseries}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\normalsize\sffamily\bfseries\itshape}{\thesubsection}{0.5em}{}
+
+% --- 6. TẠO KHUNG XÁM CHO ABSTRACT & ĐỊNH DẠNG KEYWORDS ---
+\usepackage{xcolor}
+\usepackage{mdframed}
+\definecolor{absgray}{gray}{0.92} % Màu nền xám nhạt
+
+\renewenvironment{abstract}{%
+    \begin{mdframed}[backgroundcolor=absgray, hidealllines=true, innertopmargin=1em, innerbottommargin=1em, innerleftmargin=1em, innerrightmargin=1em]
+    \noindent{\sffamily\bfseries Abstract}\par\vspace{0.5em}
+    \small
+}{%
+    \end{mdframed}
+}
+
+\newcommand{\keywords}[1]{\vspace{1em}\noindent\small\textbf{Keywords:} #1}
+
+
+% ==========================================
+% BẮT ĐẦU SOẠN THẢO NỘI DUNG TỪ ĐÂY
+% ==========================================
+\begin{document}
+
+\title{Title of the article}
+
+\author{Quang Chinh Pham \\[0.5em] % Dấu \\ để xuống dòng, [0.5em] để tạo chút khoảng cách
+\small\textit{Email: chinh.pq2514007@sis.hust.edu.vn}}
+
+\maketitle
+\thispagestyle{fancy} % Bắt buộc để trang đầu tiên hiện Header
+
+\begin{abstract}
+\noindent
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ante in nibh mauris cursus mattis molestie a iaculis at. Varius vel pharetra vel turpis nunc eget lorem.
+\end{abstract}
+
+\keywords{keyword1, keyword2, keyword3}
+
+\vspace{2em} % Khoảng cách trước khi vào bài
+
+\section{Section 1}
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+
+\subsection{Subsection 1}
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+\end{document}
